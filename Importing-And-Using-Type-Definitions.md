@@ -1,4 +1,4 @@
-We'll be walking importing and using type definitions. This guide assumes you've followed the installation steps in the [README](https://github.com/flowtype/flow-typed/blob/master/README.md), and that you've installed the the definitions for your project's dependencies.
+This guide assumes you've followed the installation steps in the [README](https://github.com/flowtype/flow-typed/blob/master/README.md), and that you've installed the the definitions for your project's dependencies.
 
 ## Existing Definitions
 
