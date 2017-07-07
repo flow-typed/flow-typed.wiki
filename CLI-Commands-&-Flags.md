@@ -1,5 +1,14 @@
 A list of available commands for the flow-typed cli tool, and their flags. The `--help` flag is available for all commands.
 
+* [create-stub](#create-stub)
+* [install](#install)
+* [run-tests](#run-tests)
+* [search](#search)
+* [update](#update)
+* [update-cache](#update-cache)
+* [validate-defs](#validate-defs)
+* [version](#version)
+
 # create-stub
 
 Create a libdef stub for an untyped npm package.
