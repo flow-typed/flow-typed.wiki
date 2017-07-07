@@ -4,7 +4,7 @@ A list of available commands for the flow-typed cli tool, and their flags. The `
 
 Create a libdef stub for an untyped npm package.
 
-### Examples
+#### Examples
 
 ```
 flow-typed create-stub foo@^1.2.0
@@ -16,6 +16,7 @@ flow-typed create-stub foo bar baz
 |Shorthand|Longhand|Description|Type|
 |---------|--------|-----------|----|
 |-o|-overwrite|Overwrite an existing stub if it is already present in the`flow-typed` directory and has been modified|boolean|
+
 
 # install
 
@@ -40,86 +41,103 @@ flow-typed install axios@0.11.x
 
 \* Not yet available on the latest release of `flow-typed`on npm
 
+
 # run-tests
+
+Run definition tests for library definitions in the flow-typed project.
 
 ### Examples
 
 ```
-
+flow-typed run-tests
+flow-typed run-tests axios
+flow-typed run-tests axios_v0.16.x
 ```
 
 ### Flags
 
-|Shorthand|Longhand|Description|Type|Default|
-|---------|--------|-----------|----|-------|
-||||||
+|Shorthand|Longhand|Description|Type|
+|---------|--------|-----------|----|
+||--onlyChanged|Only runs tests on changed definitions|boolean||
+
 
 # search
 
+Perform a simple search (by name) of available libdefs.
+
 ### Examples
 
 ```
-
+flow-typed search axios
 ```
 
 ### Flags
 
-|Shorthand|Longhand|Description|Type|Default|
-|---------|--------|-----------|----|-------|
-||||||
+|Shorthand|Longhand|Description|Type|
+|---------|--------|-----------|----|
+|-f|--flowVersion|The Flow version that fetched libdefs must be compatible with|string|
+
 
 # update
 
+Download updates for any installed libdefs. Note: This is just an alias of `flow-typed install --overwrite`.
+
 ### Examples
 
 ```
-
+flow-typed update
+flow-typed update underscore
 ```
 
 ### Flags
 
-|Shorthand|Longhand|Description|Type|Default|
-|---------|--------|-----------|----|-------|
-||||||
+N/A
+
 
 # update-cache
 
+Update the flow-typed definitions cache.
+
 ### Examples
 
 ```
-
+flow-typed update-cache
 ```
 
 ### Flags
 
-|Shorthand|Longhand|Description|Type|Default|
-|---------|--------|-----------|----|-------|
-||||||
+|Shorthand|Longhand|Description|Type|
+|---------|--------|-----------|----|
+|-d|--debug|Enable verbose messages for the update procedure|boolean|
+
 
 # validate-defs
 
+Validate the structure of the `/definitions` directory.
+
 ### Examples
 
 ```
-
+flow-typed validate-defs
 ```
 
-### Flags
+## Flags
 
-|Shorthand|Longhand|Description|Type|Default|
-|---------|--------|-----------|----|-------|
-||||||
+N/A
+
 
 # version
 
+Print the CLI version.
+
 ### Examples
 
 ```
-
+flow-typed version
 ```
 
 ### Flags
 
-|Shorthand|Longhand|Description|Type|Default|
-|---------|--------|-----------|----|-------|
-||||||
+|Shorthand|Longhand|Description|Type|
+|---------|--------|-----------|----|
+|-g|--showDelegatorVersion|Include info about the globally-installed CLI package if it has delegated to a locally-installed one|boolean|
