@@ -55,3 +55,5 @@ And you're done! You can now use the type checked version of `makeAwesome`, and 
 ```
 let awesomeThing: AwesomeType = Awesome.makeAwesome('thing');
 ```
+
+<sub>This wiki page was created to clarify issue [#438](https://github.com/flowtype/flow-typed/issues/438).</sub>
