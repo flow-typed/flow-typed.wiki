@@ -46,9 +46,10 @@ flow-typed install axios@0.11.x
 ||-o|-overwrite|Overwrite an existing libdef, of the same version, if it is already present in the`flow-typed` directory and has been modified|boolean|
 |||--verbose|Print additional, verbose info while installing libdefs|boolean|
 |*|-s|--skip|Do not generate stubs for missing libdefs|boolean|
-|*|-p|--packageDir|The relative path of package.json where flow-bin is installed|string|
+|†|-p|--packageDir|The relative path of package.json where flow-bin is installed|string|
 
 \* Not yet available on the latest release of `flow-typed`on npm
+\† Proposed and accepted, but unmerged
 
 
 # run-tests
