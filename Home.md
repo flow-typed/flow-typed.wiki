@@ -4,4 +4,4 @@ If you need a hand getting started using typedefs, [[Importing And Using Type De
 
 Looking to contribute a definition? Awesome! Take a look at [[Contributing Library Definitons|Contributing-Library-Definitions]]. Updates to existing definitions are also appreciated.
 
-If you have any questions, the [[FAQ|FAQs]] is a good place to look for answers.
+If you have any questions, or come across issues when using `flow-typed`, the [[FAQ|FAQs]] might just have an answer.
