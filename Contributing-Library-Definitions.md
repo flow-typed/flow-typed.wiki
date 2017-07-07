@@ -49,7 +49,7 @@ Tests ensure that library definitions continue to work as expected and the
 `flow-typed` tooling ensures that it's as easy as possible to find and install
 library definitions.
 
-#### Writing LibDef Tests
+### Writing LibDef Tests
 
 **When you contribute a new library definition (or make a change to an existing
 one), you must include tests with your change.**
