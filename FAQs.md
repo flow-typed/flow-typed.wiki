@@ -1,12 +1,4 @@
-## Questions
-
-### How do I use a definition?
-
-The wiki page on [Importing & Using Existing Definitions](https://github.com/flowtype/flow-typed/wiki/Importing-And-Using-Type-Definitions#existing-definitions) details how to use typedefs present in `flow-typed`.
-
-### What if I want to write my own?
-
-[Manual Definitions](https://github.com/flowtype/flow-typed/wiki/Importing-And-Using-Type-Definitions#manualcustom-definitions) has a short guide on writing custom definitions and including them in your project.
+## General Questions
 
 ### Why do I need to commit the libdefs that `flow-typed` installs for my project?
 
