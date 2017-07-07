@@ -1,12 +1,14 @@
-## How do I use a definition?
+## Questions
+
+### How do I use a definition?
 
 The wiki page on [Importing & Using Existing Definitions](https://github.com/flowtype/flow-typed/wiki/Importing-And-Using-Type-Definitions#existing-definitions) details how to use typedefs present in `flow-typed`.
 
-## What if I want to write my own?
+### What if I want to write my own?
 
-[Manual Definitions](https://github.com/flowtype/flow-typed/wiki/Importing-And-Using-Type-Definitions#manualcustom-definitions) has a short guide on writing custom definitions, and including them in your project.
+[Manual Definitions](https://github.com/flowtype/flow-typed/wiki/Importing-And-Using-Type-Definitions#manualcustom-definitions) has a short guide on writing custom definitions and including them in your project.
 
-## Why do I need to commit the libdefs that `flow-typed` installs for my project?
+### Why do I need to commit the libdefs that `flow-typed` installs for my project?
 
 Libdefs in flow-typed are tagged at both Flow and library version when they are
 installed, but libdefs themselves can improve over time. For example, they may
@@ -21,7 +23,9 @@ So if/when you wish to upgrade a libdef that you've already checked in to your
 project's version control, you can do so explicitly with the
 `flow-typed install --overwrite` command.
 
-## When I install the `flow-typed` CLI, I get an error that mentions `OpenSSL or Libgcrypt`
+## Issues
+
+### When I install the `flow-typed` CLI, I get an error that mentions `OpenSSL or Libgcrypt`
 
 You may need to install Libgcrypt. Try setting up
 [homebrew](http://brew.sh/index.html) and running `brew install libgcrypt`.
@@ -29,7 +33,7 @@ You may need to install Libgcrypt. Try setting up
 This issue was first reported here:
 [#336](https://github.com/flowtype/flow-typed/issues/336)
 
-## When I install the `flow-typed` CLI, I get an error immediately after `[configuring libssh2]`
+### When I install the `flow-typed` CLI, I get an error immediately after `[configuring libssh2]`
 
 You may need to install OpenSSL. Try setting up
 [homebrew](http://brew.sh/index.html) and running `brew install openssl`.
