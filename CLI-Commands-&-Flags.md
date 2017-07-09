@@ -22,10 +22,12 @@ flow-typed create-stub foo bar baz
 
 ### Flags
 
-|Shorthand|Longhand|Description|Type|
-|---------|--------|-----------|----|
-|-o|-overwrite|Overwrite an existing stub if it is already present in the`flow-typed` directory and has been modified|boolean|
+||Shorthand|Longhand|Description|Type|
+|-|---------|--------|-----------|----|
+||-o|--overwrite|Overwrite an existing stub if it is already present in the`flow-typed` directory and has been modified|boolean|
+|*|-l|--libdefDir|Use a custom directory to install libdefs (instead of the default, `./flow-typed`)|string|
 
+\* Not yet available on the latest release of `flow-typed`on npm
 
 # install
 
@@ -43,10 +45,11 @@ flow-typed install axios@0.11.x
 ||Shorthand|Longhand|Description|Type|
 |-|---------|--------|-----------|----|
 ||-f|--flowVersion|The Flow version that fetched libdefs must be compatible with|string|
-||-o|-overwrite|Overwrite an existing libdef, of the same version, if it is already present in the`flow-typed` directory and has been modified|boolean|
+||-o|--overwrite|Overwrite an existing libdef, of the same version, if it is already present in the`flow-typed` directory and has been modified|boolean|
 |||--verbose|Print additional, verbose info while installing libdefs|boolean|
 |*|-s|--skip|Do not generate stubs for missing libdefs|boolean|
 |†|-p|--packageDir|The relative path of package.json where flow-bin is installed|string|
+|*|-l|--libdefDir|Use a custom directory to install libdefs (instead of the default, `./flow-typed`)|string|
 
 \* Not yet available on the latest release of `flow-typed`on npm
 \† Proposed and accepted, but unmerged
