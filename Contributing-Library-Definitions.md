@@ -38,7 +38,7 @@ Versions are semver versions with some restrictions:
 
 * All of MAJOR, MINOR, and PATCH versions must be specified. It's acceptable to
   specify `x` in place of a number for MINOR and PATCH, but MAJOR cannot be `x`.
-* Library versions may not specify a semver range, but Flow versions can of the
+* Library versions cannot specify a semver range, but Flow versions can of the
   following forms:
   * **`flow_v0.22.x-`**: Flow v0.22.x and above
   * **`flow_v0.22.x-v0.28.x`**: Flow versions v0.22.x up to v0.28.x (inclusive)
