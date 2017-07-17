@@ -13,6 +13,6 @@ Before editing your `package.json`, take a look at the available [[CLI commands 
 
 And done! Now, instead of using `flow-typed install`, use `npm run flow-typed-install`, and your customizations will be applied every time.
 
-## `.flowconfig`
+### `.flowconfig`
 
 There is currently no way to customize `flow-typed` through flow's `.flowconfig` file.
