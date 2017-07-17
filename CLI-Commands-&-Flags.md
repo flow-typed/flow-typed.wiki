@@ -22,12 +22,10 @@ flow-typed create-stub foo bar baz
 
 ### Flags
 
-||Shorthand|Longhand|Description|Type|
-|-|---------|--------|-----------|----|
-||-o|--overwrite|Overwrite an existing stub if it is already present in the`flow-typed` directory and has been modified|boolean|
-|*|-l|--libdefDir|Use a custom directory to install libdefs (instead of the default, `./flow-typed`)|string|
-
-\* Not yet available on the latest release of `flow-typed`on npm
+|Shorthand|Longhand|Description|Type|
+|---------|--------|-----------|----|
+|-o|--overwrite|Overwrite an existing stub if it is already present in the`flow-typed` directory and has been modified|boolean|
+|-l|--libdefDir|Use a custom directory to install libdefs (instead of the default, `./flow-typed`)|string|
 
 # install
 
@@ -38,20 +36,20 @@ Installs libdefs into the ./flow-typed directory.
 ```
 flow-typed install
 flow-typed install axios@0.11.x
+flow-typed install --ignoreDef peer bundle
 ```
 
 ### Flags
 
-||Shorthand|Longhand|Description|Type|
-|-|---------|--------|-----------|----|
-||-f|--flowVersion|The Flow version that fetched libdefs must be compatible with|string|
-||-o|--overwrite|Overwrite an existing libdef, of the same version, if it is already present in the`flow-typed` directory and has been modified|boolean|
-|||--verbose|Print additional, verbose info while installing libdefs|boolean|
-|*|-s|--skip|Do not generate stubs for missing libdefs|boolean|
-|*|-p|--packageDir|The relative path of package.json where flow-bin is installed|string|
-|*|-l|--libdefDir|Use a custom directory to install libdefs (instead of the default, `./flow-typed`)|string|
-
-\* Not yet available on the latest release of `flow-typed`on npm
+|Shorthand|Longhand|Description|Type|
+|---------|--------|-----------|----|
+|-f|--flowVersion|The Flow version that fetched libdefs must be compatible with|string|
+|-o|--overwrite|Overwrite an existing libdef, of the same version, if it is already present in the`flow-typed` directory and has been modified|boolean|
+||--verbose|Print additional, verbose info while installing libdefs|boolean|
+|-s|--skip|Do not generate stubs for missing libdefs|boolean|
+|-p|--packageDir|The relative path of package.json where flow-bin is installed|string|
+|-l|--libdefDir|Use a custom directory to install libdefs (instead of the default, `./flow-typed`)|string|
+|-i|--ignoreDef|Dependency categories to ignore when installing definitions. Available options are `dev`, `bundle`, and `peer`.|array|
 
 
 # run-tests
