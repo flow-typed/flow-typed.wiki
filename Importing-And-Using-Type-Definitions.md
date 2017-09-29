@@ -4,7 +4,7 @@ This guide assumes you've followed the installation steps in the [README](https:
 
 _NOTE: Using the `/flow-typed` directory for `libdefs` is a convention that enables Flow to JustWork™ out of the box and encourages consistency across projects that use Flow, but it is also possible to explicitly configure Flow to look elsewhere for `libdefs` using the `[libs]` section of your `.flowconfig`.[ [1] ](https://flow.org/en/docs/libdefs/)_
 
-Once you've installed the definitions (via `flow-typed install...`), you can start using them right right away.  For instance, if you're using `underscore` methods, simply import the underscore library:
+Once you've installed the definitions (via `flow-typed install...`), you can start using them right away.  For instance, if you're using `underscore` methods, simply import the underscore library:
 
 ```
 import _ from 'underscore';
