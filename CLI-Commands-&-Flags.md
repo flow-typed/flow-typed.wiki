@@ -36,7 +36,7 @@ Installs libdefs into the ./flow-typed directory.
 ```
 flow-typed install
 flow-typed install axios@0.11.x
-flow-typed install --ignoreDef peer bundle
+flow-typed install --ignoreDeps peer bundle
 ```
 
 ### Flags
@@ -49,7 +49,7 @@ flow-typed install --ignoreDef peer bundle
 |-s|--skip|Do not generate stubs for missing libdefs|boolean|
 |-p|--packageDir|The relative path of package.json where flow-bin is installed|string|
 |-l|--libdefDir|Use a custom directory to install libdefs (instead of the default, `./flow-typed`)|string|
-|-i|--ignoreDef|Dependency categories to ignore when installing definitions. Available options are `dev`, `bundle`, and `peer`.|array|
+|-i|--ignoreDeps|Dependency categories to ignore when installing definitions. Available options are `dev`, `bundle`, and `peer`.|array|
 
 
 # run-tests
