@@ -2,7 +2,7 @@ Congrats on getting `flow-typed` set up! There are a small number of configurati
 
 ## Custom Scripts
 
-Before editing your `package.json`, take a look at the available [[CLI commands and options|CLI-Commands-&-Flags]]. Create an entry for each command you'd like to customize.
+Before editing your `package.json`, take a look at the available [[CLI Commands & Flags|CLI-Commands-and-Flags]]. Create an entry for each command you'd like to customize.
 
 ```
 "scripts": {
