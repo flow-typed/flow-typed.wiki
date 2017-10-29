@@ -69,6 +69,7 @@ flow-typed run-tests axios_v0.16.x
 |Shorthand|Longhand|Description|Type|
 |---------|--------|-----------|----|
 ||--onlyChanged|Only runs tests on changed definitions|boolean||
+||--path|Override default path for libdef root (Mainly for testing purposes)|string||
 
 
 # search
