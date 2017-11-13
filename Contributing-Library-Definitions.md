@@ -49,6 +49,8 @@ Tests ensure that library definitions continue to work as expected and the
 `flow-typed` tooling ensures that it's as easy as possible to find and install
 library definitions.
 
+When submitting new library definitions, opt for `flow_v0.25.x-` instead of `flow_all`. Starting with Flow v0.25 you can use the syntax `declare module.exports: type;`.
+
 ### Writing LibDef Tests
 
 **When you contribute a new library definition (or make a change to an existing
