@@ -21,6 +21,25 @@ project's version control, you can do so explicitly with the
 
 If you're not planing on versioning your definitions, the preferred way is to copy source files to `*.js.flow` format, and include them with the release.
 
+### How do I build type definitions that depend on other definitions?
+
+Types can be imported from other `flow-typed` definitions, or from external definitions, using `import type`:
+
+```javascript
+import type { Dispatch, Store } from "redux";
+
+declare module "react-redux" {
+  declare type Context = { store: Store<*, *> };
+}
+
+// OR
+
+declare module "react-redux" {
+  import type { Dispatch, Store } from "redux";
+  declare type Context = { store: Store<*, *> };
+}
+```
+
 ## Issues
 
 ### When I install the `flow-typed` CLI, I get an error that mentions `OpenSSL or Libgcrypt`
