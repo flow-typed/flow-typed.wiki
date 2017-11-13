@@ -15,6 +15,12 @@ So if/when you wish to upgrade a libdef that you've already checked in to your
 project's version control, you can do so explicitly with the
 `flow-typed install --overwrite` command.
 
+### What is the preferred way for a module to provide its own libdef?
+
+> I'm writing a Node module. I would like to expose my module's types so that dependent projects (if they are also using Flow) may automatically use types. Should I PR a libdef into flow-typed after publishing my module? Or is it better to just include .js.flow file(s) with my published code?
+
+If you're not planing on versioning your definitions, the preferred way is to copy source files to `*.js.flow` format, and include them with the release.
+
 ## Issues
 
 ### When I install the `flow-typed` CLI, I get an error that mentions `OpenSSL or Libgcrypt`
