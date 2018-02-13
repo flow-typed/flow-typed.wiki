@@ -26,6 +26,7 @@ flow-typed create-stub foo bar baz
 |---------|--------|-----------|----|
 |-o|--overwrite|Overwrite an existing stub if it is already present in the`flow-typed` directory and has been modified|boolean|
 |-l|--libdefDir|Use a custom directory to install libdefs (instead of the default, `./flow-typed`)|string|
+|-r|--rootDir|Directory of .flowconfig relative to node_modules|string|
 
 # install
 
@@ -50,6 +51,7 @@ flow-typed install --ignoreDeps peer bundle
 |-p|--packageDir|The relative path of package.json where flow-bin is installed|string|
 |-l|--libdefDir|Use a custom directory to install libdefs (instead of the default, `./flow-typed`)|string|
 |-i|--ignoreDeps|Dependency categories to ignore when installing definitions. Available options are `dev`, `bundle`, and `peer`.|array|
+|-r|--rootDir|Directory of .flowconfig relative to node_modules|string|
 
 
 # run-tests
