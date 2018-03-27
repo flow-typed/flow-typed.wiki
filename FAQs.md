@@ -26,16 +26,18 @@ If you're not planing on versioning your definitions, the preferred way is to co
 Types can be imported from other `flow-typed` definitions, or from external definitions, using `import type`:
 
 ```javascript
+declare module "react-redux" {
+  import type { Dispatch, Store } from "redux";
+  declare type Context = { store: Store<*, *> };
+}
+```
+
+*Do not* do it this way (where the import is outside the module declaration), as it will silently type the imports as `any`:
+
+```javascript
 import type { Dispatch, Store } from "redux";
 
 declare module "react-redux" {
-  declare type Context = { store: Store<*, *> };
-}
-
-// OR
-
-declare module "react-redux" {
-  import type { Dispatch, Store } from "redux";
   declare type Context = { store: Store<*, *> };
 }
 ```
