@@ -42,6 +42,8 @@ declare module "react-redux" {
 }
 ```
 
+Think **very carefully** before you import types from other libraries. We have no smart way to track dependencies between libdefs.
+
 ## Issues
 
 ### When I install the `flow-typed` CLI, I get an error that mentions `OpenSSL or Libgcrypt`
