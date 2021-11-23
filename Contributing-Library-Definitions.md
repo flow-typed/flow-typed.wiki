@@ -49,7 +49,7 @@ Tests ensure that library definitions continue to work as expected and the
 `flow-typed` tooling ensures that it's as easy as possible to find and install
 library definitions.
 
-When submitting new library definitions, opt for `flow_v0.25.x-` instead of `flow_all`. Starting with Flow v0.25 you can use the syntax `declare module.exports: type;`.
+When submitting new library definitions, opt for `flow_v0.83.x-` instead of `flow_all`. Starting with Flow v0.83 you can use the syntax `declare module.exports: type;`.
 
 ### Writing LibDef Tests
 
@@ -62,8 +62,8 @@ declared in the libdef in a way they are expected to be used. Flow-typed CI will
 then run all applicable versions of Flow against the test file to be sure that
 only *expected* errors occur.
 
-In order to write code where you expect an error, you can put `// $ExpectError`
+In order to write code where you expect an error, you can put `// $FlowExpectedError`
 on the line above one of the lines listed in the error. This tells the test
 runner to ignore errors that mention that line. **We require at least 1
-// $ExpectError in each test**. This helps to ensure that the test is actually
+`// $FlowExpectedError` in each test**. This helps to ensure that the test is actually
 exercising types like the author expects it to be.
